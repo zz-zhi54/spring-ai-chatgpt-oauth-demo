@@ -1,0 +1,14 @@
+target/
+*.db
+*.db.*
+*.log
+*.cp
+*.class
+*.jar
+.env*
+*.pem
+*.key
+*.p12
+.idea/
+.vscode/
+.DS_Store
